@@ -1,6 +1,6 @@
 const {Sequelize}=require('sequelize');
 
-const sequelize = new Sequelize('dummy', 'root', 'Himesh1999@', {
+const sequelize = new Sequelize('students', 'root', 'Himesh1999@', {
   host: 'localhost',
   dialect: 'mysql'
 });

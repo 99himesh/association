@@ -2,15 +2,19 @@ const {Sequelize,DataTypes}=require("sequelize");
 const sequelize=require("../utils/database.js")
 
 
-const dummyModel=sequelize.define(
-    'dummy',{
+const students=sequelize.define(
+    'students',{
         id:{
             type:DataTypes.INTEGER,
             primaryKey:true,
             autoIncrement:true,
             allowNull:false
         },
-        dummyName:{
+        name:{
+          type:DataTypes.STRING,
+          allowNull:false  
+        },
+         email:{
           type:DataTypes.STRING,
           allowNull:false  
         }
@@ -20,4 +24,4 @@ const dummyModel=sequelize.define(
 )
 
 
-module.exports=dummyModel;
+module.exports=students;
